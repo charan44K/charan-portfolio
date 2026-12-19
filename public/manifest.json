@@ -1,6 +1,6 @@
 {
   "short_name": "Sai Charan Kummetha",
-  "name": "Sai Charan Kummetha - Product Manager, AI Native Experiences",
+  "name": "Sai Charan Kummetha - Product Manager, Agentic AI Platforms",
   "icons": [
     {
       "src": "favicon.svg",
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#0A0712",
-  "background_color": "#0A0712"
+  "theme_color": "#f5f4ee",
+  "background_color": "#f5f4ee"
 }
