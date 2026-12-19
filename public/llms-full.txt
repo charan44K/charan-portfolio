@@ -74,6 +74,7 @@ A builder first. 5.5 years across product management, software engineering and a
 
 ## Education
 
+- Georgia Institute of Technology: MS in Computer Science (OMSCS), in progress, expected end of 2028, part-time alongside work. Focus on machine learning, AI and robotics, to strengthen computer science fundamentals.
 - Indian Institute of Technology Kharagpur: Bachelor's (Honours), Architecture, 2016–2021, 7.6 CGPA.
 - Narayana Institute: Intermediate (MPC), 2014–2016, 97%.
 - Dr. KKR's Gowtham School: SSC, 2014, 9.7 CGPA.

@@ -10,7 +10,7 @@ Sai Charan Kummetha is a builder first: he takes products from 0→1 to scale an
 - Current role: Product Manager II, Applied AI Platforms & Agentic Experiences, Paytm (Feb 2026 to present).
 - Focus at Paytm: agentic AI use cases across consumer, merchant, FSE and commerce apps, built as reusable platform capabilities (voice and browser agents, orchestration, evaluation, observability) that improve lending, discovery and support funnels. Cut voice funnel drop-offs from ~60% to ~10%.
 - Previously: Product Manager, AI & Automation at Vegrow (2024–2026); SDE II / Tech Lead at Vegrow (2022–2024); Software Engineer at Livsyt (2021–2022); Computational Design Intern at Arth Design Build (2020).
-- Education: Bachelor's (Honours) in Architecture, IIT Kharagpur, 2016–2021.
+- Education: MS in Computer Science, Georgia Institute of Technology (OMSCS), in progress, expected end of 2028, focused on machine learning, AI and robotics. Bachelor's (Honours) in Architecture, IIT Kharagpur, 2016–2021.
 - Recognition: Rising Star, Paytm (2026); Excellence Award, Vegrow (2025); Google Foobar invitee (2023).
 - Contact: saicharankummetha@gmail.com
 
