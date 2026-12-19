@@ -14,7 +14,7 @@ Building since childhood: shelters, rope-ways between trees and a four-wheeled c
 
 ## Key numbers
 
-- Voice funnel drop-off cut from ~60% to ~10% (Paytm)
+- 5× growth scaled through as Tech Lead (Vegrow)
 - AI task completion raised from 40% to 70% (Vegrow)
 - Customer NPS raised from 30 to 65 (Vegrow)
 - ₹70 Cr+ GMV supported by supply chain and finance products (Vegrow)
@@ -31,7 +31,7 @@ Building since childhood: shelters, rope-ways between trees and a four-wheeled c
 ### Product Manager II, Applied AI Platforms & Agentic Experiences, Paytm (Feb 2026 – present)
 - Building agentic AI use cases across multiple Paytm products with a platform approach: shared agent capabilities that teams reuse rather than rebuild.
 - Applying agents to improve the lending, discovery and support funnels across consumer, merchant, FSE and commerce apps.
-- Cut voice funnel drop-offs from ~60% to ~10% by fixing failure points across latency, connection reliability, UX feedback and conversational design.
+- Improved voice funnel conversion by fixing failure points across latency, connection reliability, UX feedback and conversational design.
 - Owns strategy, roadmap, experimentation and adoption for platform SDKs, voice and browser agents, multi-agent orchestration, evaluation and observability.
 
 ### Product Manager, AI & Automation, Vegrow (Jul 2024 – Feb 2026)
