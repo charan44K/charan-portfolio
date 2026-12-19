@@ -1,0 +1,43 @@
+# Sai Charan Kummetha
+
+> Product Manager II at Paytm (Applied AI Platforms & Agentic Experiences). Builds agentic AI products and autonomous systems: reusable agent capabilities that improve products, redefining how products are built, how people interact with computers, and how systems work on their own as AI takes the lead. Works on agentic AI use cases across multiple products as a platform to improve lending, discovery and support funnels. Around six years out of college, all spent building: software, then products, now agentic AI. IIT Kharagpur (Architecture) graduate and Google Foobar invitee. Based in Bengaluru, India.
+
+Sai Charan Kummetha is a builder first: he takes products from 0→1 to scale and pairs product execution with hands-on depth in distributed systems, LLMs, voice and browser agents, and multi-agent orchestration.
+
+## Key facts
+
+- Full name: Sai Charan Kummetha (also written Kummetha Sai Charan).
+- Current role: Product Manager II, Applied AI Platforms & Agentic Experiences, Paytm (Feb 2026 to present).
+- Focus at Paytm: agentic AI use cases across consumer, merchant, FSE and commerce apps, built as reusable platform capabilities (voice and browser agents, orchestration, evaluation, observability) that improve lending, discovery and support funnels.
+- Previously: Product Manager, AI & Automation at Vegrow (2024–2026); SDE II / Tech Lead at Vegrow (2022–2024); Software Engineer at Livsyt (2021–2022); Computational Design Intern at Arth Design Build (2020).
+- Education: MS in Computer Science, Georgia Institute of Technology (OMSCS), in progress, expected end of 2028, focused on machine learning, AI and robotics. Bachelor's (Honours) in Architecture, IIT Kharagpur, 2016–2021.
+- Recognition: Rising Star, Paytm (2026); Excellence Award, Vegrow (2025); Google Foobar invitee (2023).
+- Contact: saicharankummetha@gmail.com
+
+## Pages
+
+- [Home](https://www.saicharankummetha.com/): profile, selected work, experience, skills, recognition, writing, side builds, education and contact.
+- [Full profile for LLMs](https://www.saicharankummetha.com/llms-full.txt): the complete site content in plain Markdown.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sai-charan-k/)
+- [GitHub](https://github.com/charan44k)
+- [Writing on Medium](https://saicharankummetha.medium.com)
+
+## Writing
+
+- [Why MCP When We Already Have Tool Calling?](https://saicharankummetha.medium.com/why-mcp-when-we-already-have-tool-calling-f563cfcf1e39): what Model Context Protocol adds beyond function calls.
+- [LLMs Are Stateless. Context Is the Product.](https://saicharankummetha.medium.com/llms-are-stateless-context-is-the-product-336c50ae637c): why context engineering matters more than the model.
+- [The Anatomy of an AI Agent](https://saicharankummetha.medium.com/ai-agents-explained-simply-from-thinking-to-taking-action-b95de2216529): how agents think, decide and act.
+- [High-Stakes Decisions, Incomplete Information](https://saicharankummetha.medium.com/high-stakes-decisions-incomplete-information-ee366074b8c1)
+- [User Experience: The Real Differentiator in the Age of AI](https://saicharankummetha.medium.com/user-experience-the-real-differentiator-in-the-age-of-ai-7bf0e9b5611d)
+- [From Blueprints to Code](https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915): the story of moving from architecture at IIT Kharagpur into software engineering, and then product.
+
+## Earlier essays (general thoughts)
+
+- [How Neural Networks Explain Sociology: Our Surroundings Matter](https://medium.com/genai-llms/how-neural-networks-explain-sociology-our-surroundings-matter-af97825777be) (Sep 2025): Why our surroundings matter, seen through the lens of neural networks.
+- [The Sociology of Individual Character](https://saicharankummetha.medium.com/the-sociology-of-individual-character-how-society-shapes-our-decisions-and-aspirations-97aa3716ef65) (Jun 2024): How society shapes our decisions and aspirations.
+- [Empowering Farmers: Transforming Agricultural Credit Access](https://saicharankummetha.medium.com/empowering-farmers-transforming-agricultural-credit-access-353249af0a06) (Jan 2024): Rethinking how farmers get access to credit.
+- [India 2040: Crafting Tomorrow's Triumphs with Visionary Growth](https://saicharankummetha.medium.com/india-2040-crafting-tomorrows-triumphs-with-visionary-growth-47a1a2201555) (Dec 2023): The growth that could shape India's next two decades.
+- [Harmony in Diversity: The Socio-Capitalist Vision for Balanced Progress](https://saicharankummetha.medium.com/harmony-in-diversity-the-socio-capitalist-vision-for-balanced-progress-f2240a6b71d7) (Nov 2023): A case for balancing markets and society.

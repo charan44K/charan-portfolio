@@ -1,0 +1,88 @@
+# Sai Charan Kummetha: full profile
+
+> Product Manager II at Paytm (Applied AI Platforms & Agentic Experiences). Builds agentic AI products and autonomous systems: reusable agent capabilities that improve products, redefining how products are built, how people interact with computers, and how systems work on their own as AI takes the lead. Works on agentic AI use cases across multiple products as a platform to improve lending, discovery and support funnels. Around six years out of college, all spent building: software, then products, now agentic AI. Bengaluru, India.
+
+Website: https://www.saicharankummetha.com/
+Email: saicharankummetha@gmail.com
+LinkedIn: https://www.linkedin.com/in/sai-charan-k/
+GitHub: https://github.com/charan44k
+Writing: https://saicharankummetha.medium.com
+
+## About
+
+Building since childhood: shelters, rope-ways between trees and a four-wheeled cart made from whatever was at hand in a grandmother's village. Loved mechanics, geometry and electromagnetism at school, which led to architecture at IIT Kharagpur, a technical programme spanning maths, programming, structures, HVAC (mechanical engineering) and lighting (electrical engineering) alongside design and planning. A computational design internship in 2020 led to a move into software engineering, then product; programming came easily, having written a first program in C in 7th standard. Around six years out of college, all spent building: first software, then products, now agentic AI products and autonomous systems. Long term, wants to build a technology company at the convergence of AI, consumer tech and AEC. Full story: https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915
+
+## Key numbers
+
+- 5× growth scaled through as Tech Lead (Vegrow)
+- AI task completion raised from 40% to 70% (Vegrow)
+- Customer NPS raised from 30 to 65 (Vegrow)
+- ₹70 Cr+ GMV supported by supply chain and finance products (Vegrow)
+- 2,000+ hours saved a month through Digital Quality Reports (Vegrow)
+
+## Selected work
+
+- Agentic AI as a platform (Paytm, 2026): reusable voice and browser agents, orchestration, evaluation and observability that product teams plug in to improve lending, discovery and support funnels.
+- AI Voice Platform, 0→1 (Vegrow, 2024–2026): 30K+ conversations a month across profiling, NPS and slot booking; task completion 40% → 70%; multi-provider stack cut unit operating cost by 30%.
+- Procure-to-Pay platform, 0→1 (Vegrow): purchase request → PO → goods receipt → invoice → payment; approval turnaround down 40%, financial leakage down ~8%.
+
+## Experience
+
+### Product Manager II, Applied AI Platforms & Agentic Experiences, Paytm (Feb 2026 – present)
+- Building agentic AI use cases across multiple Paytm products with a platform approach: shared agent capabilities that teams reuse rather than rebuild.
+- Applying agents to improve the lending, discovery and support funnels across consumer, merchant, FSE and commerce apps.
+- Improved voice funnel conversion by fixing failure points across latency, connection reliability, UX feedback and conversational design.
+- Owns strategy, roadmap, experimentation and adoption for platform SDKs, voice and browser agents, multi-agent orchestration, evaluation and observability.
+
+### Product Manager, AI & Automation, Vegrow (Jul 2024 – Feb 2026)
+- Led 0→1 strategy for Vegrow's AI Voice Platform, scaling to 30K+ conversations a month.
+- Raised AI task completion from 40% to 70% and customer NPS from 30 to 65.
+- Built a multi-provider voice platform that ended vendor lock-in and cut unit operating costs by 30%.
+- Shipped workflow and visibility products behind ₹70 Cr+ GMV; took Digital Quality Reports from ~10% to 100% adoption; launched a Procure-to-Pay platform that cut approval time by 40%.
+
+### SDE II / Tech Lead, Vegrow (Oct 2022 – Jun 2024)
+- Grew from SDE I to leading an 8-person team as Vegrow scaled from ₹100 Cr to ₹500 Cr+ revenue.
+- Architected distributed inventory traceability and authentication platforms in Golang, Kafka and MongoDB.
+- Led the AWS ECS → EKS migration and CI/CD modernisation through 5× growth with zero downstream disruption; contributed LiDAR and stereo-capture computer vision work.
+
+### Software Engineer, Livsyt (May 2021 – Oct 2022)
+- Founding engineering team on a construction management platform that grew from $0 to $0.5M ARR.
+- Built RBAC, audit logging, state-machine workflow orchestration and observability with Node.js, TypeScript, PostgreSQL and AWS.
+
+### Computational Design Intern, Arth Design Build (Jan – May 2020)
+- Built generative design workflows with Python, Revit APIs, Dynamo and NSGA-II for parking, daylight and tower orientation problems.
+
+## Skills
+
+- Product: product strategy, 0→1 development, discovery, roadmapping, experimentation, A/B testing, analytics, user research, UX, platform products, GTM.
+- AI & agents: LLMs, voice agents, browser agents, multi-agent systems, agent orchestration, evaluation, observability, RAG, MCP, STT/TTS.
+- Engineering: Golang, Python, TypeScript, Node.js, distributed systems, Kafka, SQL/NoSQL, Kubernetes, Docker, AWS, WebRTC, WebSockets.
+
+## Recognition
+
+- 2026: Rising Star, Paytm
+- 2025: Excellence Award, Vegrow
+- 2024: Led a company-wide hackathon at Vegrow (95%+ participation)
+- 2023: Google Foobar invitee
+- 2018: Special Mention, HOSMAC HHAC (all-India architecture student competition)
+- 2017: Runner-up, Vertical Design Problem (Arth Design Build)
+
+## Earlier essays (general thoughts)
+
+- [How Neural Networks Explain Sociology: Our Surroundings Matter](https://medium.com/genai-llms/how-neural-networks-explain-sociology-our-surroundings-matter-af97825777be) (Sep 2025): Why our surroundings matter, seen through the lens of neural networks.
+- [The Sociology of Individual Character](https://saicharankummetha.medium.com/the-sociology-of-individual-character-how-society-shapes-our-decisions-and-aspirations-97aa3716ef65) (Jun 2024): How society shapes our decisions and aspirations.
+- [Empowering Farmers: Transforming Agricultural Credit Access](https://saicharankummetha.medium.com/empowering-farmers-transforming-agricultural-credit-access-353249af0a06) (Jan 2024): Rethinking how farmers get access to credit.
+- [India 2040: Crafting Tomorrow's Triumphs with Visionary Growth](https://saicharankummetha.medium.com/india-2040-crafting-tomorrows-triumphs-with-visionary-growth-47a1a2201555) (Dec 2023): The growth that could shape India's next two decades.
+- [Harmony in Diversity: The Socio-Capitalist Vision for Balanced Progress](https://saicharankummetha.medium.com/harmony-in-diversity-the-socio-capitalist-vision-for-balanced-progress-f2240a6b71d7) (Nov 2023): A case for balancing markets and society.
+
+## Side builds
+
+- Fluxgo (ongoing, https://fluxgo.in): an intercity carpool app for India on iOS, Android and web.
+- Omni AI (paused, https://omni.vachas.ai): an experiment in reading GitHub, Slack and CI/CD activity with AI to show real engineering progress.
+
+## Education
+
+- Georgia Institute of Technology: MS in Computer Science (OMSCS), in progress, expected end of 2028. Focus on machine learning, AI and robotics, to strengthen computer science fundamentals.
+- Indian Institute of Technology Kharagpur: Bachelor's (Honours), Architecture, 2016–2021, 7.6 CGPA.
+- Narayana Institute: Intermediate (MPC), 2014–2016, 97%.
+- Dr. KKR's Gowtham School: SSC, 2014, 9.7 CGPA.
