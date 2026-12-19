@@ -10,7 +10,7 @@ Writing: https://saicharankummetha.medium.com
 
 ## About
 
-Building since childhood: shelters, rope-ways between trees and a four-wheeled cart made from whatever was at hand in a grandmother's village. Loved mechanics, geometry and electromagnetism at school and wrote a first program, in C, in 7th standard. Studied architecture at IIT Kharagpur, a technical programme spanning maths, programming, structures, HVAC (mechanical engineering) and lighting (electrical engineering) alongside design and planning. A computational design internship in 2020 led to a move into software engineering, then product. Today builds agentic AI products and autonomous systems, with 5.5 years across product, engineering and applied AI. Long term, wants to build a technology company at the convergence of AI, consumer tech and AEC. Full story: https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915
+Building since childhood: shelters, rope-ways between trees and a four-wheeled cart made from whatever was at hand in a grandmother's village. Loved mechanics, geometry and electromagnetism at school, which led to architecture at IIT Kharagpur, a technical programme spanning maths, programming, structures, HVAC (mechanical engineering) and lighting (electrical engineering) alongside design and planning. A computational design internship in 2020 led to a move into software engineering, then product; programming came easily, having written a first program in C in 7th standard. Today builds agentic AI products and autonomous systems, with 5.5 years across product, engineering and applied AI. Long term, wants to build a technology company at the convergence of AI, consumer tech and AEC. Full story: https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915
 
 ## Key numbers
 
@@ -74,7 +74,7 @@ Building since childhood: shelters, rope-ways between trees and a four-wheeled c
 
 ## Education
 
-- Georgia Institute of Technology: MS in Computer Science (OMSCS), in progress, expected end of 2028, part-time alongside work. Focus on machine learning, AI and robotics, to strengthen computer science fundamentals.
+- Georgia Institute of Technology: MS in Computer Science (OMSCS), in progress, expected end of 2028. Focus on machine learning, AI and robotics, to strengthen computer science fundamentals.
 - Indian Institute of Technology Kharagpur: Bachelor's (Honours), Architecture, 2016–2021, 7.6 CGPA.
 - Narayana Institute: Intermediate (MPC), 2014–2016, 97%.
 - Dr. KKR's Gowtham School: SSC, 2014, 9.7 CGPA.
