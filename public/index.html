@@ -137,15 +137,13 @@ a{color:inherit}
 .scroll{overflow-x:auto}
 
 /* nav */
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:60px}
+.btn.sm{min-height:38px;padding:0 16px;font-size:14px}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--acc);transform-origin:left;transform:scaleX(var(--p,0))}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;white-space:nowrap}
 .mark i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 22%,transparent);animation:pulse 2.4s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--acc) 0%,transparent)}}
-nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-nav .links a{flex:none;text-decoration:none;color:var(--mute);font-size:14px;padding:10px 12px;border-radius:99px}
-nav .links a:hover,nav .links a.on{color:var(--ink);background:var(--card)}
-@media(max-width:720px){nav .links{display:none}}
 
 /* hero */
 header{border-bottom:1px solid var(--line);background-image:radial-gradient(color-mix(in srgb,var(--ink) 14%,transparent) 1px,transparent 1.2px);background-size:22px 22px;background-position:center}
@@ -270,6 +268,33 @@ footer{padding-block:clamp(64px,10vw,128px) 32px;background-image:radial-gradien
 .mail:hover{color:var(--acc-ink)}
 .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:clamp(56px,8vw,96px);padding-top:24px;border-top:1px solid var(--line);font:500 13px var(--mono);color:var(--mute)}
 
+/* dock */
+.dock{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100% - 16px);bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;gap:2px;padding:6px;background:color-mix(in srgb,#fbfaf6 80%,transparent);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 34px -14px rgba(20,20,19,.28);animation:dockin .9s .5s both cubic-bezier(.2,.9,.3,1.15)}
+@keyframes dockin{from{opacity:0;translate:0 140%}}
+.dock a{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:var(--mute);transition:transform .28s cubic-bezier(.3,1.6,.5,1),color .2s,background .2s}
+.dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;animation:bob 3.6s ease-in-out infinite;animation-delay:calc(var(--i) * -.45s)}
+@keyframes bob{50%{transform:translateY(-2.5px)}}
+@media(hover:hover){.dock a:hover{transform:translateY(-7px) scale(1.2);color:var(--ink);background:var(--card)}
+.dock a:hover+a,.dock a:has(+a:hover){transform:translateY(-3px) scale(1.08)}}
+.dock a.on{color:var(--ink);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.dock a.on::after{content:"";position:absolute;bottom:4px;width:4px;height:4px;border-radius:50%;background:var(--acc)}
+.dock a span{position:absolute;bottom:calc(100% + 12px);font-size:12px;font-weight:500;background:var(--ink);color:var(--bg);padding:5px 9px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;translate:0 4px;transition:opacity .18s,translate .18s}
+.dock a:hover span,.dock a:focus-visible span{opacity:1;translate:0 0}
+.dock a:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+@media(max-width:420px){.dock{padding:4px;gap:0}.dock a{width:40px;height:44px}}
+body{padding-bottom:84px}
+
+/* ambient glow and motion */
+header{position:relative;overflow:hidden}
+header::after{content:"";position:absolute;width:min(620px,80vw);aspect-ratio:1;right:2%;top:2%;background:radial-gradient(circle,rgba(217,119,87,.26),rgba(217,119,87,0) 62%);animation:drift 18s ease-in-out infinite alternate;pointer-events:none}
+header .wrap{position:relative;z-index:1}
+@keyframes drift{to{transform:translate(-12%,10%) scale(1.15)}}
+.port{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;will-change:transform;box-shadow:0 30px 60px -40px rgba(20,20,19,.35)}
+.case,.award,.edu .main,.edu .side div,.skills div{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .35s}
+@media(hover:hover){.case:hover,.award:hover,.edu .main:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--ink) 22%,var(--line));box-shadow:0 18px 40px -26px rgba(20,20,19,.35)}}
+.case b,.metric b{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.dock,.dock svg,header::after{animation:none}.port{transition:none}}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .js .rv.in{opacity:1;transform:none}
@@ -278,14 +303,15 @@ footer{padding-block:clamp(64px,10vw,128px) 32px;background-image:radial-gradien
 </head>
 <body>
 
-<nav>
+<nav class="top">
   <div class="wrap">
     <a class="mark" href="#top"><i></i>Sai Charan Kummetha</a>
-    <div class="links">
-      <a href="#about">About</a><a href="#cases">Selected work</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#recognition">Recognition</a><a href="#writing">Writing</a><a href="#education">Education</a><a href="#contact">Contact</a>
-    </div>
+    <a class="btn sm" href="#contact">Get in touch</a>
   </div>
+  <i class="prog" aria-hidden="true"></i>
 </nav>
+<nav class="dock" aria-label="Sections"><a href="#about" style="--i:0" aria-label="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg><span>About</span></a><a href="#cases" style="--i:1" aria-label="Selected work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="3.5"/></svg><span>Selected work</span></a><a href="#work" style="--i:2" aria-label="Experience"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></svg><span>Experience</span></a><a href="#skills" style="--i:3" aria-label="Skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/></svg><span>Skills</span></a><a href="#recognition" style="--i:4" aria-label="Recognition"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9.2 13.2 8 21l4-2.2 4 2.2-1.2-7.8"/></svg><span>Recognition</span></a><a href="#writing" style="--i:5" aria-label="Writing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17v3zM14.5 7.5l2 2"/></svg><span>Writing</span></a><a href="#education" style="--i:6" aria-label="Education"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c3 2.2 8 2.2 11 0v-5M21.5 9v5"/></svg><span>Education</span></a><a href="#contact" style="--i:7" aria-label="Contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>Contact</span></a></nav>
+
 
 <header id="top">
   <div class="wrap">
@@ -460,11 +486,45 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 document.querySelectorAll(".rv").forEach(el => reduce ? el.classList.add("in") : io.observe(el));
 
 /* active nav link */
-const navLinks = [...document.querySelectorAll("nav .links a")];
+const navLinks = [...document.querySelectorAll(".dock a")];
 const spy = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
 }), { rootMargin: "-45% 0px -50% 0px" });
 document.querySelectorAll("section[id],footer[id]").forEach(s => spy.observe(s));
+
+/* scroll progress */
+const prog = $(".prog"); let pq = 0;
+const setProg = () => { pq = 0; const h = document.documentElement; prog.style.setProperty("--p", (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)).toFixed(4)); };
+addEventListener("scroll", () => { if (!pq) pq = requestAnimationFrame(setProg); }, { passive: true }); setProg();
+
+/* dot-matrix "decode": digits and letters flicker, then settle */
+const decode = el => {
+  const nodes = []; const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()) nodes.push([w.currentNode, w.currentNode.nodeValue]);
+  const t0d = performance.now(), dur = 900;
+  const step = now => {
+    const k = Math.min(1, (now - t0d) / dur);
+    nodes.forEach(([n, txt]) => { n.nodeValue = [...txt].map((c, i) => {
+      if (k >= 1 || i / txt.length < k) return c;
+      if (/[0-9]/.test(c)) return String(Math.floor(Math.random() * 10));
+      if (/[A-Za-z]/.test(c)) return "ABCDEFGHJKLMNPRSTUVXYZ"[Math.floor(Math.random() * 22)];
+      return c; }).join(""); });
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+};
+if (!reduce) {
+  const dio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { decode(e.target); dio.unobserve(e.target); } }), { threshold: .6 });
+  document.querySelectorAll(".metric b, .case b, h1 span").forEach(el => dio.observe(el));
+}
+
+/* portrait tilts gently toward the pointer */
+const tiltEl = $("#port");
+if (!reduce && matchMedia("(hover: hover)").matches) {
+  tiltEl.addEventListener("pointermove", e => { const r = tiltEl.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    tiltEl.style.transform = `perspective(900px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg) translateZ(0)`; });
+  tiltEl.addEventListener("pointerleave", () => { tiltEl.style.transform = ""; });
+}
 
 /* dot-matrix portrait: each value 0-f is brightness sampled from the headshot */
 const G = `fffffffffffffffffffffffffffffffeccbccdefffffffffffffffffffff
