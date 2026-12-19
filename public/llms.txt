@@ -1,6 +1,6 @@
 # Sai Charan Kummetha
 
-> Product Manager II at Paytm (Applied AI Platforms & Agentic Experiences). Builds agentic AI products and autonomous systems: reusable agent capabilities that improve products, redefining how products are built, how people interact with computers, and how systems work on their own as AI takes the lead. Works on agentic AI use cases across multiple products as a platform to improve lending, discovery and support funnels. 5.5 years across product management, software engineering and applied AI. IIT Kharagpur (Architecture) graduate and Google Foobar invitee. Based in Bengaluru, India.
+> Product Manager II at Paytm (Applied AI Platforms & Agentic Experiences). Builds agentic AI products and autonomous systems: reusable agent capabilities that improve products, redefining how products are built, how people interact with computers, and how systems work on their own as AI takes the lead. Works on agentic AI use cases across multiple products as a platform to improve lending, discovery and support funnels. Around six years out of college, all spent building: software, then products, now agentic AI. IIT Kharagpur (Architecture) graduate and Google Foobar invitee. Based in Bengaluru, India.
 
 Sai Charan Kummetha is a builder first: he takes products from 0→1 to scale and pairs product execution with hands-on depth in distributed systems, LLMs, voice and browser agents, and multi-agent orchestration.
 
