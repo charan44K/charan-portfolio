@@ -32,4 +32,4 @@ Sai Charan Kummetha is a builder first: he takes products from 0→1 to scale an
 - [The Anatomy of an AI Agent](https://saicharankummetha.medium.com/ai-agents-explained-simply-from-thinking-to-taking-action-b95de2216529): how agents think, decide and act.
 - [High-Stakes Decisions, Incomplete Information](https://saicharankummetha.medium.com/high-stakes-decisions-incomplete-information-ee366074b8c1)
 - [User Experience: The Real Differentiator in the Age of AI](https://saicharankummetha.medium.com/user-experience-the-real-differentiator-in-the-age-of-ai-7bf0e9b5611d)
-- [From Blueprints to Code](https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915)
+- [From Blueprints to Code](https://saicharankummetha.medium.com/from-blueprints-to-code-a-journey-from-architecture-to-software-development-53f35c42f915): the story of moving from architecture at IIT Kharagpur into software engineering, and then product.
