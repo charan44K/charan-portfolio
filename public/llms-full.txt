@@ -67,6 +67,14 @@ Building since childhood: shelters, rope-ways between trees and a four-wheeled c
 - 2018: Special Mention, HOSMAC HHAC (all-India architecture student competition)
 - 2017: Runner-up, Vertical Design Problem (Arth Design Build)
 
+## Earlier essays (general thoughts)
+
+- [How Neural Networks Explain Sociology: Our Surroundings Matter](https://medium.com/genai-llms/how-neural-networks-explain-sociology-our-surroundings-matter-af97825777be) (Sep 2025): Why our surroundings matter, seen through the lens of neural networks.
+- [The Sociology of Individual Character](https://saicharankummetha.medium.com/the-sociology-of-individual-character-how-society-shapes-our-decisions-and-aspirations-97aa3716ef65) (Jun 2024): How society shapes our decisions and aspirations.
+- [Empowering Farmers: Transforming Agricultural Credit Access](https://saicharankummetha.medium.com/empowering-farmers-transforming-agricultural-credit-access-353249af0a06) (Jan 2024): Rethinking how farmers get access to credit.
+- [India 2040: Crafting Tomorrow's Triumphs with Visionary Growth](https://saicharankummetha.medium.com/india-2040-crafting-tomorrows-triumphs-with-visionary-growth-47a1a2201555) (Dec 2023): The growth that could shape India's next two decades.
+- [Harmony in Diversity: The Socio-Capitalist Vision for Balanced Progress](https://saicharankummetha.medium.com/harmony-in-diversity-the-socio-capitalist-vision-for-balanced-progress-f2240a6b71d7) (Nov 2023): A case for balancing markets and society.
+
 ## Side builds
 
 - Fluxgo (ongoing, https://fluxgo.in): an intercity carpool app for India on iOS, Android and web.
