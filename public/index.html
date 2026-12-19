@@ -561,7 +561,7 @@ const loop = now => {
   if (!done && (now - t0) / 1000 > ROWS / 38 + 0.9) finish();
   raf = visible && !(done && (now - t0) / 1000 > ROWS / 38 + 2.2) ? requestAnimationFrame(loop) : 0;
 };
-if (reduce) finish();
+if (reduce) finish(); else setTimeout(finish, 3200); // never leave the photo hidden
 const ro = new ResizeObserver(size); ro.observe(cv);
 const vis = new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !raf && !reduce) raf = requestAnimationFrame(loop); });
 vis.observe(cv);
