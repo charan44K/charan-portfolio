@@ -324,6 +324,7 @@ header .wrap{position:relative;z-index:1}
 .build p{margin:8px 0 0;font-size:15px;color:var(--mute)}
 @media(max-width:760px){.builds{grid-template-columns:minmax(0,1fr)}}
 /* resume request */
+.req .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,48px);margin-top:clamp(48px,7vw,80px);padding:clamp(22px,3vw,36px);border:1px solid var(--line);border-radius:28px;background:var(--card)}
 .req h3{font:400 clamp(24px,2.6vw,32px)/1.1 "Source Serif 4",Georgia,serif;margin:0 0 10px}
 .req p{margin:0;color:var(--mute)}
@@ -399,6 +400,7 @@ header .wrap{position:relative;z-index:1}
         <p class="lede">I build agentic AI products and autonomous systems: reusable agent capabilities that make products measurably better. <em>Redefining how we build products, how people interact with computers, and how systems work on their own in a world where AI takes the lead.</em></p>
         <div class="cta">
           <a class="btn pri" href="#contact">Get in touch</a>
+          <a class="btn" href="#resume">Resume ↓</a>
           <a class="btn" href="https://www.linkedin.com/in/sai-charan-k/">LinkedIn ↗</a>
           <a class="btn" href="https://saicharankummetha.medium.com">Blog ↗</a>
           <a class="btn" href="https://github.com/charan44k">GitHub ↗</a>
@@ -587,13 +589,16 @@ header .wrap{position:relative;z-index:1}
       <a class="btn" href="https://github.com/charan44k">GitHub ↗</a>
     </div>
     <div class="req rv" id="resume">
-      <div><h3>Request my resume</h3><p>Tell me who you are and why, and I'll send it to you by email.</p></div>
+      <div><h3>Download my resume</h3><p>Leave your details and the PDF downloads straight away. I'll only use them to get back to you.</p></div>
       <form id="reqform" novalidate>
         <label>Name<input id="rq-name" name="name" autocomplete="name" required></label>
-        <label>Email<input id="rq-email" name="email" type="email" autocomplete="email" required></label>
+        <label>Email<input id="rq-email" name="email" type="email" autocomplete="email"></label>
+        <label>Phone<input id="rq-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+        <label>Company <em>(optional)</em><input id="rq-company" name="company" autocomplete="organization"></label>
         <label>Purpose<select id="rq-purpose" name="purpose"><option>Hiring</option><option>Collaboration</option><option>Speaking or events</option><option>Other</option></select></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input id="rq-hp" name="website" tabindex="-1" autocomplete="off"></label>
         <label class="full">Note <em>(optional)</em><textarea id="rq-note" name="note" rows="3"></textarea></label>
-        <div class="full act"><button class="btn pri" type="submit">Request resume</button><span class="hint" id="rq-msg" role="status"></span></div>
+        <div class="full act"><button class="btn pri" type="submit">Download resume</button><span class="hint" id="rq-msg" role="status"></span></div>
       </form>
     </div>
     <div class="fine"><span>© 2026 Sai Charan Kummetha</span><span>Bengaluru, India</span></div>
@@ -650,18 +655,31 @@ if (!reduce && matchMedia("(hover: hover)").matches) {
   tiltEl.addEventListener("pointerleave", () => { tiltEl.style.transform = ""; });
 }
 
-/* resume request: builds an email to me with the visitor's details */
+/* resume download: logs the visitor's details to my sheet, then downloads the PDF */
 const rf = $("#reqform"), rmsg = $("#rq-msg"), ME = "saicharankummetha@gmail.com";
-rf.addEventListener("submit", e => {
+const RESUME_URL = "/resume/Sai_Charan_Kummetha_Resume.pdf";
+const LOG_URL = "__APPS_SCRIPT_URL__";
+rf.addEventListener("submit", async e => {
   e.preventDefault();
-  const name = $("#rq-name"), email = $("#rq-email"), purpose = $("#rq-purpose").value, note = $("#rq-note").value.trim();
-  let bad = null;
-  [[name, name.value.trim().length > 1], [email, /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())]].forEach(([el, ok]) => { el.setAttribute("aria-invalid", !ok); if (!ok && !bad) bad = el; });
-  if (bad) { rmsg.textContent = "Please add your name and a valid email."; bad.focus(); return; }
-  const subject = `Resume request from ${name.value.trim()} (${purpose})`;
-  const body = `Hi Sai Charan,\n\nI'd like to request your resume.\n\nName: ${name.value.trim()}\nEmail: ${email.value.trim()}\nPurpose: ${purpose}${note ? `\n\n${note}` : ""}\n`;
-  location.href = `mailto:${ME}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  rmsg.innerHTML = `Your email app should open with the request ready to send. If it doesn't, email <a href="mailto:${ME}">${ME}</a>.`;
+  const name = $("#rq-name"), email = $("#rq-email"), phone = $("#rq-phone");
+  const okName = name.value.trim().length > 1;
+  const okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+  const okPhone = phone.value.replace(/[^0-9]/g, "").length >= 8;
+  name.setAttribute("aria-invalid", !okName);
+  email.setAttribute("aria-invalid", !(okEmail || okPhone));
+  phone.setAttribute("aria-invalid", !(okEmail || okPhone));
+  if (!okName) { rmsg.textContent = "Please add your name."; name.focus(); return; }
+  if (!(okEmail || okPhone)) { rmsg.textContent = "Please add a valid email or phone number."; email.focus(); return; }
+  if ($("#rq-hp").value) return;
+  const data = { name: name.value.trim(), email: email.value.trim(), phone: phone.value.trim(),
+    company: $("#rq-company").value.trim(), purpose: $("#rq-purpose").value, note: $("#rq-note").value.trim(),
+    page: location.href, ua: navigator.userAgent };
+  const btn = rf.querySelector("button"); btn.disabled = true; rmsg.textContent = "Preparing your download…";
+  try { await fetch(LOG_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) }); } catch (_) {}
+  const a = document.createElement("a"); a.href = RESUME_URL; a.download = "Sai_Charan_Kummetha_Resume.pdf"; document.body.appendChild(a); a.click(); a.remove();
+  const first = data.name.split(" ")[0].replace(/[<>&"']/g, "");
+  rmsg.innerHTML = `Thanks, ${first}. Your download has started. If it didn't, <a href="${RESUME_URL}" download>download it here</a>.`;
+  btn.disabled = false;
 });
 
 /* experience visual follows the role in view */
